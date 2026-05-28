@@ -1,0 +1,638 @@
+body{
+    margin: 0;
+    padding-top: 0;
+    text-align: center;
+    background:#eae9f1;
+    padding-bottom: 100px;
+}
+
+
+/*BOTÃO DA MÚSICA*/ 
+#btn-musica{
+
+    position: fixed;
+
+    top: 15px;
+
+    right: 15px;
+
+    z-index: 999;
+
+    background: rgb(92, 19, 134);
+
+    color: white;
+
+    border: none;
+
+    border-radius: 50%;
+
+    width: 50px;
+
+    height: 50px;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+}
+
+/* efeito hover */
+#btn-musica:hover{
+
+    transform: scale(1.1);
+
+    background: rgb(136, 37, 194);
+}
+
+/*BANNER*/
+
+.parallax-container {
+    background-image: url('banner2.png');
+    height: 100vh; /* altura = 100% da tela (viewport) */
+    margin: 0;
+    padding-top: 1px; /* espaço interno da div */
+    background-attachment: fixed; /* deixa a imagem fixa*/
+    background-position: center; /* centraliza a imagem */
+    background-repeat: no-repeat; /* evita repetir a imagem */
+    background-size: cover; /* faz a imagem cobrir toda a área */
+}
+ 
+/*AQUI É O CABEÇALHO*/
+.text {      /*cabecalho todo*/
+    text-align: center;
+}
+
+.title {  /*titulo principal*/
+    font-family: "Playfair Display";
+    font-size: 90px;
+    color: rgb(0, 0, 0);
+    padding-top: 100px;
+    text-align: center;
+}
+
+.subtitle { /*subtitulo*/
+    font-family: "Cormorant Garamond";
+    font-size: 60px;
+    color: rgb(136, 37, 194);
+    margin-top: 15px;  /* espaço entre título e subtítulo */
+}
+
+/*AQUI É A INTRODUÇÃO COM A FOTO*/ 
+.sobre{
+    display: flex;         /*coloca lado a lado*/
+    align-items: center;  /*alinha verticalmete*/
+    gap: 20px;           /*espaço entre foto e imagem*/
+    margin-top: 100px;
+}
+.imagens{
+    width: 500px;   /*tamanho imagem*/
+    border-radius: 10px;    /*borda - curva*/
+    margin-left: 100px;   /*entre margem e foto*/
+    margin-bottom:100px;
+}
+.texto {
+    font-size: 25px;
+    font-weight: 500;
+    max-width: 550px;   /*Controla o tamanho da caixa do texto*/
+    text-align: justify;  /*Controla o alinhamento do texto*/
+    line-height: 2.0;   /*Controla o espaço entre as linhas*/
+    margin-bottom:100px;
+    font-weight: 500;
+}
+
+
+/* container */
+.cards-container {
+    display: flex; /* coloca lado a lado */
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 0;
+    flex-wrap: wrap; /* quebra linha se precisar */
+}
+
+/* card */
+.card {
+    width: 200px;
+    height: 130px; /* fechado */
+    padding: 15px;
+    background-color: #dac9eb;
+    border: 3px solid rgb(92, 19, 134); /* borda roxa */
+    border-radius: 15px;
+    overflow: hidden; /* esconde texto */
+    transition: 0.4s;
+    cursor: pointer;
+    margin-top: 50px;
+    margin-bottom: 100px;
+
+}
+
+/* abre no hover */
+.card:hover {
+    height: 320px; /* aumentei pra caber TODO o texto */
+    width: 250px;
+
+}
+
+/* título */
+.card h3 {
+    margin-bottom: 10px;
+    text-align: center;
+    color: rgb(92, 19, 134);
+    font-size: 22px;
+
+}
+
+/* texto */
+.card p {
+    text-align: justify; /* alinhado */
+    line-height: 1.5;
+    font-size: 18px;
+}
+
+
+/*AQUI VAMOS MEXER NO MENU*/
+#menu-toggle {        /* liga e desliga o menu */
+    display: none;   /* esconde o botão */
+}
+
+
+.menu-icon {     /* ícone ☰ */
+    position: fixed;  /* fixa na tela */
+    top: 10px;        /* distância do topo */
+    left: 10px;       /* distância da esquerda */
+    font-size: 30px;
+    cursor: pointer;
+    padding: 10px;  /*espaço interno*/
+    color: rgb(103, 13, 155);
+    
+}
+
+.menu {   /* o menu e elementos dele */
+    position: fixed;  /*igual ao ícone */
+    top: 60px;        /* abaixo do ☰ */
+    left: 50px;
+    display: none;  /*esconde menu*/
+    background-color: rgb(255, 255, 255);
+    width: 200px; /*largura*/
+}
+
+/* quando clicar */
+#menu-toggle:checked + .menu-icon + .menu { /*checked indica que um checkbox está selecionado ou marcado.*/
+    display: block;
+}
+
+
+.menu ul {            /* lista */
+    list-style: none;  /* tira as bolinhas da lista */
+    padding: 0;   /* remove espaço interno da lista */
+    margin: 0;   /* remove espaço externo */
+}
+
+.menu li {  /*para ficar igual botão*/
+    padding: 10px; /*cria espaço dentro de cada item*/
+}
+
+.menu a {
+    color: rgb(166, 101, 241);   /* muda a cor do texto */
+    text-decoration: none; /* tira o sublinhado do link */
+}
+
+/*links*/
+
+.links{
+    float: left;
+    padding-top: 5px;
+    padding-left: 9px;
+    padding-right: 9px;
+    padding-bottom: 5px;
+    font-family: fantasy;
+    font-size: 20px;
+}
+
+/*divisão dos assuntos*/
+.line{
+    height: 6px;
+    background-color: #000;
+    width: 950px;
+    margin: 8px auto;
+    margin-top: 90px;
+}
+/*APROFUNDANDO*/
+
+#aprofundando{
+    margin-top: 90px;
+}
+
+.question1{
+    font-size: 40px;
+    margin-top: 90px;
+    text-align: left;
+    margin-left: 90px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: rgb(92, 19, 134);
+}
+
+.onde{
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 25px;
+    text-align: justify;
+    margin-right: 90px; 
+    margin-left: 90px;
+   
+}
+
+.imagemap{
+    width: 500px;   /*tamanho imagem*/
+    border-radius: 60px;    /*borda - curva*/
+    margin-left: 150px;   /*entre margem e foto*/
+}
+
+.quando{
+    font-size: 25px;
+    text-align: justify;
+    margin-right: 90px; 
+    margin-left: 90px;
+}
+
+#imgciclo{
+    width: 30 0px;   /*tamanho imagem*/
+    border-radius: 60px;    /*borda - curva*/
+    margin-left: 450px;
+}
+
+
+.question2{
+    font-size: 40px;
+    margin-top: 50px;
+    text-align: justify;
+    margin-left: 10px;
+    margin-right: 90px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: rgb(92, 19, 134);
+}
+
+h2{
+    font-size: 28px;
+    font-weight: 600;
+    margin-top:10px;
+}
+
+
+/* container do carrossel */
+.carrossel {
+    text-align: center; /* centraliza conteúdo */
+    width: 80%; /* largura */
+    margin: auto; /* centraliza na página */
+    position: relative; /* permite posicionar setas */
+}
+
+/* imagem fixa */
+#imgciclo {
+    width: 300px; /* tamanho da imagem */
+    margin: 20px auto; /* espaço */
+    display: block; /* centraliza */
+}
+
+/* esconde os radios (só servem para controle) */
+input[type="radio"] {
+    display: none;
+}
+
+/* área dos slides */
+.slides {
+    min-height: 320px; /* evita cortar texto */
+}
+
+/* slides começam escondidos */
+.slide {
+    display: none;
+    padding: 20px;
+}
+
+/* mostra o slide correto dependendo do radio marcado */
+#s1:checked ~ .slides .slide:nth-child(1),
+#s2:checked ~ .slides .slide:nth-child(2),
+#s3:checked ~ .slides .slide:nth-child(3) {
+    display: block;
+}
+
+/* título do slide */
+.ciclo {
+    font-size: 25px; /* tamanho */
+    font-weight: 700; /* negrito */
+    color: rgb(92, 19, 134); /* cor */
+    margin-bottom: 5px; /* aproxima do texto */
+}
+
+/* texto */
+.slide p {
+    max-width: 650px; /* largura máxima */
+    margin: 8px auto; /* centraliza */
+    line-height: 1.6; /* espaçamento entre linhas */
+}
+
+/* setas */
+.setas label {
+    position: absolute; /* posiciona sobre o carrossel */
+    top: 50%; /* centraliza vertical */
+    transform: translateY(-50%);
+    font-size: 30px; /* tamanho da seta */
+    cursor: pointer; /* mãozinha */
+    display: none; /* escondidas por padrão */
+    padding: 10px;
+}
+
+/* mostra apenas as setas do slide ativo */
+#s1:checked ~ .setas .s1,
+#s2:checked ~ .setas .s2,
+#s3:checked ~ .setas .s3 {
+    display: block;
+}
+
+/* posição das setas */
+.prev { left: 0; } /* seta esquerda */
+.next { right: 0; } /* seta direita */
+
+/* bolinhas */
+.dots {
+    margin-top: 10px;
+}
+
+.dots label {
+    display: inline-block; /* fica lado a lado */
+    width: 12px;
+    height: 12px;
+    background: #ccc; /* cor padrão */
+    border-radius: 50%; /* deixa redondo */
+    margin: 5px;
+    cursor: pointer;
+}
+
+/* bolinha ativa */
+#s1:checked ~ .dots label:nth-child(1),
+#s2:checked ~ .dots label:nth-child(2),
+#s3:checked ~ .dots label:nth-child(3) {
+    background: rgb(92, 19, 134); /* cor ativa */
+}
+
+
+.question3{ 
+    font-size: 40px;
+    margin-top: 90px;
+    text-align: left;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.vitimas{
+    font-size: 25px;
+    text-align: justify;
+    margin-right: 90px; 
+    margin-left: 90px;
+    color: rgb(92, 19, 134);
+}
+#vitmatexto{
+    color: rgb(0, 0, 0);
+    font-size:25;
+}
+
+.tc{
+    margin-top: 100px;
+    font-size: 30px;
+    font-weight: 600;
+    color: rgb(62, 9, 94);
+}
+
+.citacao{
+    font-size: 20px;
+    margin-top: 10px;
+    font-weight: 700;
+}
+
+.vt{
+    font-size: 30px;
+    text-align: left;
+    margin-left: 90px;
+}
+
+.video-moldura {
+  border: 12px solid #7831d433;   /* cor estilo madeira */
+  padding: 10px;                /* espaço interno */
+  background-color: #4520aa2a;    /* fundo da moldura */
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5); /* sombra */
+  border-radius: 10px;          /* cantos arredondados */
+  display: block;
+  margin: 20px auto;            /* centraliza */
+}
+
+.video-moldura:hover {   /* Faz a animação ficar suave (não instantânea) */
+  transform: scale(1.05) translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.7);
+    /* transform = anima o tamanho/movimento
+   0.5s = tempo da animação
+   ease = começa rápido e termina devagar
+
+   box-shadow = anima a sombra
+   0.7s = tempo da sombra */
+}
+
+.ss{
+    font-size: 25px;
+    text-align: center;
+    font-weight: 700;
+    color: rgb(92, 19, 134);
+} 
+
+#solucao{
+    margin-top: 50px;
+    font-size: 25px;
+    display: flex;
+    gap: 150px;
+}
+#solucao1{
+    text-align: justify;
+    margin-left: 100px;
+}
+
+#solucao2{
+    text-align: justify;
+    margin-right: 150px; 
+}
+
+/*AQUI VAMOS MEXER NO LIGUE 180 - SS*/
+
+.ligue {
+    background-color: #cec4d13d; /* cor de fundo */
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px; /* deixa arredondado */
+    border: 3px solid #5e066f; /*cor da borda*/
+    text-align: center;
+    margin: 20px auto; /* centraliza na tela */
+}
+
+.ligue h2 {
+    color: #e00000; /* vermelho */
+    margin: 0;
+    font-weight: 700;
+}
+
+.ligue p {
+    margin-top: 20px;
+    color: #000000;
+    font-size:20px;
+    font-weight: 500;
+}
+
+.ligue:hover {   /* Faz a animação ficar suave (não instantânea) */
+  transform: scale(1.05) translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.7);
+    /* transform = anima o tamanho/movimento
+   0.5s = tempo da animação
+   ease = começa rápido e termina devagar
+
+   box-shadow = anima a sombra
+   0.7s = tempo da sombra */
+}
+
+
+/*INFORMACOES NO SS*/
+
+.informacoes {
+    display: flex;         /* coloca lado a lado */
+    gap: 25px;             /* espaço entre as caixas */
+    justify-content: center; /* centraliza */
+    margin-top: 10px;
+}
+
+
+.info {
+    background-color: #cec4d13d; /* cor de fundo */
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px; /* deixa arredondado */
+    border: 3px solid #5e066f; /*cor da borda*/
+    text-align: center;
+}
+
+
+.info:hover {   /* Faz a animação ficar suave (não instantânea) */
+  transform: scale(1.05) translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.7);
+    /* transform = anima o tamanho/movimento
+   0.5s = tempo da animação
+   ease = começa rápido e termina devagar
+
+   box-shadow = anima a sombra
+   0.7s = tempo da sombra */
+}
+
+
+.ni{
+    color: #e00000;
+}
+
+.di{
+    font-size: 20px;
+}
+
+.coluna {
+    display: inline-block;
+    width: 45%;
+    vertical-align: top;
+    margin: 10px;
+}
+
+#footer{
+    margin-top: 80px;
+}
+
+
+/*    CARDS DOS CONTADOS DE EMAIL E GITHUB    */
+
+.contato{
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 100px;
+    flex-wrap: wrap;
+}
+
+.cartoes{
+    width: 250px;
+    height: 150px;
+
+    perspective: 1000px;
+
+    cursor: pointer;
+
+  
+}
+
+.cartoes-interno{
+    width: 100%;
+    height: 100%;
+
+    position: relative;
+
+    transform-style: preserve-3d;
+
+    transition: transform 0.8s;
+}
+
+.cartoes.virado .cartoes-interno{
+    transform: rotateY(180deg);
+}
+
+.cartoes-frente,
+.cartoes-verso{
+    position: absolute;
+
+    width: 115%;
+    height: 110%;
+
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+
+    backface-visibility: hidden;
+
+    box-shadow: 0px 4px 10px rgba(167, 6, 6, 0.2);
+}
+
+/* FRENTE */
+
+.cartoes-frente{
+    background: #9534c2;
+    color: white;
+}
+
+/* VERSO */
+
+.cartoes-verso{
+    background: rgba(135, 92, 235, 0.548);
+    color: #333;
+
+    transform: rotateY(180deg);
+
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cartoes-verso p{
+    margin: 0;
+}
+ 
+           
+ 
